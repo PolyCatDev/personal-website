@@ -1,26 +1,11 @@
 ---
 title: About
-date: 2026-10-31T00:29:00+02:00
 menu: main
+description: About za polygonal webmaster
 ---
 
-It is I, the cat of the poly from the far away land of Romania! My main hobbies are making computers do my bidding, 3D CGI and traditional art.
+Hello there traveler! It is I, the polygonal cat from the far away land of Romania! I enjoy writing, 3D CGI, traditional art and making computers do my bidding.
 
-I'm also currently in the long process of learning Japanese. All I have to say about that is 日本語が難しいですね！
+As for music, I've found myself enjoying all sorts of stuff tho my favorite albums right now are ["Outside it is growing dark"](https://music.youtube.com/playlist?list=OLAK5uy_mU-Dx8ihf1jybt_4nCV4uSts5mAX9KqYI) and ["WAVE"](https://music.youtube.com/playlist?list=OLAK5uy_mngAAesUZ2ebmPFTpC0A2eVa1PZ_EZY74). For a taste of my beloved songs you can check out [this playlist](https://music.youtube.com/playlist?list=PLSKcIxFxGEQ0).
 
-## Ear candy
-
-<iframe
-    width="380"
-    height="380"
-    class="card"
-    style="max-width: 100%;"
-    src="https://www.youtube-nocookie.com/embed/videoseries?si=3US4k9msF7F_YWNV&amp;list=PLSKcIxFxGEQ0"
-    title="YouTube video player"
-    frameborder="0"
-    allow="clipboard-write; encrypted-media; picture-in-picture; web-share"
-    referrerpolicy="strict-origin-when-cross-origin"
-    allowfullscreen>
-</iframe>
-
-Playlist of my favorite tracks (^-^)
+ps. I'm also currently in the long process of learning Japanese. All I have to say about that is 日本語が難しいですね！
