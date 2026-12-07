@@ -8,7 +8,7 @@ theme = 'hugo-bearblog'
 title = "Website of PolyCat"
 author = "PolyCat"
 copyright = "Copyright © 2026, PolyCat."
-languageCode = "en-US"
+locale = "en-US"
 
 # Generate a nice robots.txt for SEO
 enableRobotsTXT = true
