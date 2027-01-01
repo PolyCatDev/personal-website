@@ -1,6 +1,6 @@
 ---
 title: About
-description: About za polygonal webmaster
+description: About the webmaster
 menu: main
 weight: 20
 ---
