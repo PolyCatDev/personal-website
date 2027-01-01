@@ -1,7 +1,8 @@
 ---
 title: About
-menu: main
 description: About za polygonal webmaster
+menu: main
+weight: 20
 ---
 
 Hello there traveler! It is I, the polygonal cat from the far away land of Romania! I enjoy writing, 3D CGI, traditional art and making computers do my bidding.
