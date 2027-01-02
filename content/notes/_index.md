@@ -2,7 +2,7 @@
 title: Notes
 description: My notes
 menu: main
-weight: 30
+weight: 20
 ---
 
 ## My Japanese notes

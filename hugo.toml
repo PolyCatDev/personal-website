@@ -79,10 +79,7 @@ weight = 10
 [[menus.main]]
 name = "Guestbook"
 url = "https://polycat.atabook.org/"
-
-[[menus.main]]
-name = "RSS"
-url = "/index.xml"
+weight = 40
 
 [caches]
   [caches.images]
